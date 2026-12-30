@@ -1,0 +1,27 @@
+name: Feature / rule request
+description: Suggest a new lint rule, output format, or CLI improvement.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Proposed rule or feature
+      description: What should DockerScope detect or support?
+    validations:
+      required: true
+  - type: textarea
+    id: motivation
+    attributes:
+      label: Why is this useful?
+      description: Explain the real-world Dockerfile issue or workflow this improves.
+    validations:
+      required: true
+  - type: textarea
+    id: examples
+    attributes:
+      label: Example Dockerfile (bad vs. good)
+      render: dockerfile
+  - type: textarea
+    id: false_positives
+    attributes:
+      label: Possible false positives or edge cases
