@@ -1,0 +1,34 @@
+name: Bug report / false positive
+description: Report a bug, crash, or inaccurate lint finding in DockerScope.
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the bug or false positive clearly.
+    validations:
+      required: true
+  - type: textarea
+    id: dockerfile
+    attributes:
+      label: Minimal Dockerfile snippet
+      render: dockerfile
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: Actual output
+      render: shell
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      placeholder: "e.g., Python 3.12, Linux, dockerscope 1.0.0"
